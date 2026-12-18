@@ -1,4 +1,4 @@
-#pragma once
+﻿#pragma once
 class Enemy
 {
 private:
@@ -7,7 +7,8 @@ public:
 	Enemy(int hp);
 	~Enemy();
 
-	//const 変更する必要がないもの？
-	void ShowHp() const;
+	void ShowStatus() const;
+	void Damage(int damage);
+	int GetHp() const;
 };
 
